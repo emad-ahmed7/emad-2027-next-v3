@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-// @ts-expect-error CSS imports are handled by Next.js at build time.
 import './globals.css';
 
 const siteAddress = process.env.NEXT_PUBLIC_SITE_URL
