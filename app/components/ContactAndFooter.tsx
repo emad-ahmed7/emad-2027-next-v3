@@ -17,7 +17,7 @@ export function Footer({setService}:{setService:(index:number)=>void}) {
       <div><h4>SAY HELLO</h4><a className="footer-email" href={`mailto:${email}`}>{email}</a><p>Based in Pakistan</p><p>Co-founder at Proventu AI</p></div>
       <div><h4>Site</h4><a href="#work">Works</a><a href="#about">About</a><a href="#contact">Contact</a></div>
       <div><h4>Services</h4>{services.map((service,index)=><a key={service[0]} href="#services" onClick={()=>setService(index)}>{service[0]}</a>)}</div>
-      <div><h4>Follow</h4><a href="https://github.com/Mr-devp-emad" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+      <div><h4>Follow</h4><a href="https://github.com/emad-ahmed7" target="_blank" rel="noreferrer">GitHub ↗</a></div>
     </div>
     <div className="footer-word"><Word footer/></div>
     <div className="footer-bottom"><span>© 2027 Emad Ahmed · UI prototype</span><a href="#top">Back to top ↑</a></div>
